@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Last Twilight Coffee Shop -Strategic Plan</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+:root {
+  --primary:#7c2d12;
+  --light-bg:linear-gradient(to bottom,#fff7ed,#fde68a);
+  --dark-bg:#1f1f1f;
+  --card-light:#ffffff;
+  --card-dark:#2c2c2c;
+  --text-light:#000000;
+  --text-dark:#ffffff;
+}
+body {
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:var(--light-bg);
+  color:var(--text-light);
+  scroll-behavior:smooth;
+  transition:0.4s;
+}
+body.dark {
+  background:var(--dark-bg);
+  color:var(--text-dark);
+}
+header {
+  background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+  height:70vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding:20px;
+}
+header h1{font-size:3rem;margin:0;}
+nav {
+  background:var(--primary);
+  padding:15px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+nav a{
+  color:white;
+  margin:8px 15px;
+  text-decoration:none;
+  font-weight:600;
+}
+nav a:hover{text-decoration:underline;}
+section{padding:60px 20px;max-width:1200px;margin:auto;animation:fadeIn 1s ease-in;}
+h2{color:var(--primary);} 
+.card{
+  background:var(--card-light);
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  margin-bottom:25px;
+  transition:0.4s;
+}
+body.dark .card{background:var(--card-dark);} 
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+button{
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+.toggle-btn{background:#000;color:#fff;margin-left:20px;}
+.download-btn{background:var(--primary);color:white;margin-top:20px;}
+footer{background:var(--primary);color:white;text-align:center;padding:20px;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+canvas{max-width:600px;margin:30px auto;display:block;}
+table{width:100%;border-collapse:collapse;margin-top:20px;}
+th,td{border:1px solid #ccc;padding:10px;text-align:center;}
+th{background:var(--primary);color:white;}
+@media(max-width:768px){
+  header h1{font-size:2rem;}
+  nav{flex-direction:column;align-items:center;}
+}
+</style>
+</head>
+<body>
+
+<header id="home">
+  <img src="https://cdn-icons-png.flaticon.com/512/924/924514.png" width="90" alt="Logo">
+  <h1>Last Twilight Coffee Shop</h1>
+  <p>Complete Strategic Marketing Plan (2026–2028)</p>
+  <button class="toggle-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+</header>
+
+<nav>
+  <a href="#mission">Mission & Vision</a>
+  <a href="#swot">SWOT</a>
+  <a href="#goals">SMART Goals</a>
+  <a href="#forecast">Forecast</a>
+  <a href="#financial">5-Year Financials</a>
+</nav>
+
+<section id="mission">
+<h2>Mission</h2>
+<div class="card">
+<p>Our mission is to create a warm, welcoming, and inspiring lakeside café where Generation Z, students, and young professionals can enjoy high-quality yet affordable beverages in a cozy and aesthetically pleasing environment.</p>
+<p>We are committed to delivering consistent product quality, friendly and efficient service, and a space that encourages creativity, collaboration, and meaningful connections.</p>
+<p>Last Twilight Coffee Shop exists not only to serve coffee, but to create memorable experiences that blend comfort, affordability, and community engagement.</p>
+</div>
+
+<h2>Vision</h2>
+<div class="card">
+<p>Our vision is to become the leading Gen Z café destination near Sampaloc Lake — recognized for our aesthetic ambiance, affordable premium drinks, and strong community presence.</p>
+<p>We aim to build a brand that symbolizes creativity, relaxation, and connection, eventually expanding our reach through additional branches or partnerships while maintaining our identity as a cozy lakeside café experience.</p>
+</div>
+</section>
+
+<section id="swot">
+<h2>SWOT Analysis</h2>
+<div class="grid">
+<div class="card"><h3>Strengths</h3><ul>
+<li>Strategic location near Sampaloc Lake</li>
+<li>Affordable yet quality drinks</li>
+<li>Instagram-worthy aesthetic concept</li>
+<li>Strong Gen Z positioning</li>
+<li>Cozy and study-friendly environment</li>
+<li>Free WiFi and comfortable seating</li>
+<li>Wide beverage variety</li>
+</ul></div>
+<div class="card"><h3>Weaknesses</h3><ul>
+<li>Start-up brand (low recognition)</li>
+<li>Limited capital</li>
+<li>Small workforce</li>
+<li>Limited initial menu variety</li>
+<li>Heavy reliance on social media</li>
+</ul></div>
+<div class="card"><h3>Opportunities</h3><ul>
+<li>Growing coffee culture in the Philippines</li>
+<li>Strong Gen Z café spending behavior</li>
+<li>Student population nearby</li>
+<li>Tourism around Sampaloc Lake</li>
+<li>Delivery partnerships</li>
+<li>Influencer collaborations</li>
+</ul></div>
+<div class="card"><h3>Threats</h3><ul>
+<li>Strong competitors (chains & local cafés)</li>
+<li>Price competition</li>
+<li>Rising ingredient costs</li>
+<li>Economic downturn</li>
+<li>New café entrants</li>
+<li>Utility price increases</li>
+</ul></div>
+</div>
+</section>
+
+<section id="goals">
+<h2>SMART Goals</h2>
+<div class="card"><h3>1. Increase Monthly Sales Volume</h3><p>Specific: Increase monthly cup sales.</p><p>Measurable: From 300 to 600 cups.</p><p>Time-bound: Within 12 months.</p></div>
+<div class="card"><h3>2. Build Social Media Presence</h3><p>Specific: Grow followers.</p><p>Measurable: Reach 5,000 followers.</p><p>Time-bound: Within 18 months.</p></div>
+<div class="card"><h3>3. Improve Customer Retention</h3><p>Specific: Increase repeat purchases.</p><p>Measurable: Achieve 80% repeat rate.</p><p>Time-bound: By Year 2.</p></div>
+<div class="card"><h3>4. Revenue Growth</h3><p>Increase annual revenue by 20% each year for 3 years.</p></div>
+<div class="card"><h3>5. Market Share Expansion</h3><p>Grow market share from 5% to 20% within 3 years.</p></div>
+</section>
+
+<section id="forecast">
+<h2>Forecasting Charts</h2>
+<canvas id="marketChart"></canvas>
+<canvas id="revenueChart"></canvas>
+<canvas id="shareChart"></canvas>
+</section>
+
+<section id="financial">
+<h2>5-Year Financial Projection (20% Annual Growth)</h2>
+<table>
+<tr><th>Year</th><th>Projected Annual Revenue (₱)</th></tr>
+<tr><td>Year 1</td><td>604,800</td></tr>
+<tr><td>Year 2</td><td>725,760</td></tr>
+<tr><td>Year 3</td><td>870,912</td></tr>
+<tr><td>Year 4</td><td>1,045,094.40</td></tr>
+<tr><td>Year 5</td><td>1,254,113.28</td></tr>
+</table>
+<button class="download-btn" onclick="window.print()">Download as PDF</button>
+</section>
+
+<footer>
+© 2026 Last Twilight Coffee Shop Strategic Plan
+</footer>
+
+<script>
+function toggleDarkMode(){document.body.classList.toggle('dark');}
+
+new Chart(document.getElementById('marketChart'), {
+  type:'pie',
+  data:{labels:['Students','Office Workers','Nearby Residents','Tourists'],datasets:[{data:[2000,1000,3000,2000]}]}
+});
+
+new Chart(document.getElementById('revenueChart'), {
+  type:'pie',
+  data:{labels:['Drinks Revenue ₱38,400','Snacks Revenue ₱12,000'],datasets:[{data:[38400,12000]}]}
+});
+
+new Chart(document.getElementById('shareChart'), {
+  type:'pie',
+  data:{labels:['Year 1 (5%)','Year 2 (15%)','Year 3 (20%)','Remaining Market'],datasets:[{data:[5,15,20,60]}]}
+});
+</script>
+
+</body>
+</html>
